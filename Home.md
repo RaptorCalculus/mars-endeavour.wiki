@@ -13,4 +13,6 @@ The game had to be named something more than just lava tubes - and building a co
 
 #**Design Roadmap & Ideas:**
 * [[Mike's new mining idea|New-Mining-idea]]
-* robots to include chemistry & camera complex: <https://en.wikipedia.org/wiki/Chemistry_and_Camera_complex> - make chemcam a module on the miner so players have to scan rocks.
+* robots to include chemistry & camera complex: <https://en.wikipedia.org/wiki/Chemistry_and_Camera_complex> 
+- make chemcam a module on the miner so players have to scan rocks. 
+- ChemCam is a real module on Curiosity. Scanning a rock: <https://en.wikipedia.org/wiki/Composition_of_Mars#/media/File:PIA16192-MarsCuriosityRover-Target-JakeRock-20120927.jpg>
