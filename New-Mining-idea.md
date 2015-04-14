@@ -1,0 +1,3 @@
+I figure that the tubes probably arent really big enough to put decent sized buildings into. so we'd have to mine them out to put anything sizeable into them.  I was thinking about doing something voxely, but that won't look very good. So I was thinking that if we have the mining rover near a wall and get it to start mining, we could replace that section of the wall with a different mesh that would be like the section mined out a short distance, and then backfill it with rock meshes, and remove them as we mine into it
+
+So it'll have the illusion of organically mining away from the wall
