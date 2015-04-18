@@ -14,3 +14,4 @@ Mining a rock is pretty simple. Once you've found one that you'd like to mine, c
 
 * [0] https://en.wikipedia.org/wiki/Ore_resources_on_Mars#Direct_evidence_for_useful_materials
 * [1] https://en.wikipedia.org/wiki/Laser-induced_breakdown_spectroscopy
+* [2] http://msl-scicorner.jpl.nasa.gov/Instruments/ChemCam/
