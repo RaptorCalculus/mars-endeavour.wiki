@@ -10,7 +10,7 @@ Let's say you have a need for a lot of aluminium, so you'll be on the lookout fo
 
 Mining a rock is pretty simple. Once you've found one that you'd like to mine, click on it. The laser will begin to cut away pieces of the rock. Each time you do this, you'll deplete your energy levels, so be sure to return to home base to charge up once you've run your batteries down.
 
-## What about water? We'll need to drink something, you know!
+## What about water?
 
 Thankfully, in some of the lava tubes on Mars, you'll be able to find ice. If you don't see any ice in the laa tube you're in, try exploring another tube. You're bound to find some then! Follow the same method you use to mine ores in order to "mine" the ice into water. Tasty H2O!
 
