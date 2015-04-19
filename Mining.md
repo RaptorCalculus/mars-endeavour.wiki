@@ -1,6 +1,6 @@
 ## Types of ore
 
-There are many types of elements, minerals, and compounds found on Mars [0]. Some of the most plentiful and useful are Titanium, Iron, Aluminium, Lithium, and Copper. Scattered throughout the lava tubes are rocks you can instruct a miner bot to mine. Depending on the size of the rock and the colour, you can determine which elements are likely to be found in that particular rock.
+There are many types of elements and minerals found on Mars [0]. Some of the most plentiful and useful are Titanium, Iron, Aluminium, Lithium, and Copper. Scattered throughout the lava tubes are rocks you can instruct a miner bot to mine. Depending on the size of the rock and the colour, you can determine which elements are likely to be found in that particular rock.
 
 ## How do we know which rock contains what?
 
