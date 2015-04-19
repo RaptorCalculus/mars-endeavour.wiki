@@ -14,6 +14,8 @@ Mining a rock is pretty simple. Once you've found one that you'd like to mine, c
 
 Thankfully, in some of the lava tubes on Mars, you'll be able to find ice. If you don't see any ice in the laa tube you're in, try exploring another tube. You're bound to find some then! Follow the same method you use to mine ores in order to "mine" the ice into water. Tasty H2O!
 
+Note that this isn't exactly how we expect to find ice on Mars. We know there's plenty of ice at the poles and it's possible there may be some under the surface, but we've taken this liberty since we are making a videogame, after all :)
+
 ## References
 
 * [0] https://en.wikipedia.org/wiki/Ore_resources_on_Mars#Direct_evidence_for_useful_materials
