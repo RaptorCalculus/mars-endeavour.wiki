@@ -4,4 +4,4 @@ The start menu background image is from: <https://themis.mars.asu.edu/vistas/551
 
 The lava tube entrances in the game were taken from: <http://hi-seas.org/?p=1821>.
 
-The background image on our website is from: <www.brookewayne.com>.
+The background image on our website is from: <http://www.brookewayne.com>.
