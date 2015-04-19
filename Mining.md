@@ -12,7 +12,7 @@ Mining a rock is pretty simple. Once you've found one that you'd like to mine, c
 
 ## What about water? We'll need to drink something, you know!
 
-Thankfully, in some of the lava tubes on Mars, you'll be able to find water. But, it's not in liquid form. It's ice. Follow the same method you use to mine or to "mine" the water. Tasty H2O!
+Thankfully, in some of the lava tubes on Mars, you'll be able to find ice. If you don't see any ice in the laa tube you're in, try exploring another tube. You're bound to find some then! Follow the same method you use to mine ores in order to "mine" the ice into water. Tasty H2O!
 
 ## References
 
