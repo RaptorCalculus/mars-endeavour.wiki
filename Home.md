@@ -10,7 +10,3 @@ The game offers an useful user interface, navigation and access to resources lik
 
 #**The Name - Why The Mars Endeavour: Lava Tubes?** 
 The game had to be named something more than just lava tubes - and building a colony on Mars is no easy task, nor is working in a team of seven people to build this game - they are both endeavours. 
-
-#**Design Roadmap & Ideas:**
-* [[Mike's new mining idea|New-Mining-idea]]
-* robots to include chemistry & camera complex: <https://en.wikipedia.org/wiki/Chemistry_and_Camera_complex>; make chemcam a module on the miner so players have to scan rocks. ChemCam is a real module on Curiosity. Scanning a rock: <https://en.wikipedia.org/wiki/Composition_of_Mars#/media/File:PIA16192-MarsCuriosityRover-Target-JakeRock-20120927.jpg>
