@@ -9,7 +9,7 @@ The Mars Endeavour: Lava Tubes is designed as a educational game to help both ki
 The game offers an useful user interface, navigation and access to resources like ores and ice and settlement shelters. The Mars Endeavour is a great platform to expand on with even more elements and details to capture scientific accuracy into the game. The source code is maintained here on Github. You can follow the issue tracker for bug reports and future enhancements. This project is written in Unity3d Free, so anyone could work with this platform.
 
 #**The Name - Why The Mars Endeavour: Lava Tubes?** 
-The game had to be named something more than just lava tubes - and building a colony on Mars is no easy task, nor is working in a team of seven people to build this game - they are both endeavours. 
+The game had to be named something more than just lava tubes - and building a colony on Mars is no easy task, nor is working in a team of seven people to build this game - they are both endeavors. 
 
 
 ![](http://marsendeavour.com/screenshots/The_Mars_Endeavour_2015_04_20_20_09_43_476.jpeg)
