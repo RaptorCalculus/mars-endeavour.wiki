@@ -1,6 +1,7 @@
 This is not an exhaustive list.
 
 * Hawaii Lava Tubes, Simulating Long Duration Mars Missions Here on Earth: <http://hi-seas.org/?p=1821>
+**We use real lava tube images as out entrances to the tubes in our game**
 
 * Major Gases Released from Bedrock (Sample Analysis at Mars - SAM): <https://en.wikipedia.org/wiki/Composition_of_Mars#/media/File:PIA16835-MarsCuriosityRover-JohnKleinRock-ChemAnal1.jpg>
 
